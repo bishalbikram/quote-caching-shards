@@ -1,0 +1,38 @@
+[package]
+name = "quote-caching-shards"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-nats = "0.42"
+tokio = { version = "1", features = ["full"] }
+futures = "0.3.31"
+
+serde = "1.0.228"
+serde_json = "1.0.145"
+
+# Logging
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
+tracing-appender = "0.2.3"
+
+dashmap = "6.1.0"
+
+once_cell = "1.21.3"
+parking_lot = "0.12.5"
+
+anyhow = "1.0.100"
+thiserror = "2.0.17"
+
+async-trait = "0.1.83"
+
+petgraph = "0.8.3"
+
+rayon = "1.11.0"
+
+ethnum = "1.5.2"
+
+# Web framework built on hyper + tower
+axum = "0.8.4"
+
+
